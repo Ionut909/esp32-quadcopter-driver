@@ -17,6 +17,7 @@ Firmware for a 4-motor DIY quadcopter controlled by an ESP32, powered by a 3.7V 
 - 4x Flyback Diodes (1N4148)
 - 1x MT3608 boost
 - 1x 3.7V LiPo Battery
+- 470uF capacitor
 
 ## Pinout
 | Motor | ESP32 GPIO |
