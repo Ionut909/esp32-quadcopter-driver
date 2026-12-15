@@ -19,10 +19,10 @@ Firmware for a 4-motor DIY quadcopter controlled by an ESP32, powered by a 3.7V 
 ## Pinout
 | Motor | ESP32 GPIO |
 | :--- | :---: |
-| Motor 1 (Front-Left) | GPIO [X] |
-| Motor 2 (Front-Right) | GPIO [X] |
-| Motor 3 (Rear-Left) | GPIO [X] |
-| Motor 4 (Rear-Right) | GPIO [X] |
+| Motor 1 (Front-Left) | GPIO 27 |
+| Motor 2 (Front-Right) | GPIO 14 |
+| Motor 3 (Rear-Left) | GPIO 12 |
+| Motor 4 (Rear-Right) | GPIO 13 |
 
 ## How to Use
 1. Open `esp32_drone.ino` in **Arduino IDE** (with the ESP32 board package installed).
