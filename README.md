@@ -31,18 +31,20 @@ Firmware for a 4-motor DIY quadcopter controlled by an ESP32, powered by a 3.7V 
 
 ## Safety Note
 Always test the motor outputs with the propellers removed first.
+The STOP button immediately stops all motors.
+If the phone disconnects, motors automatically stop after 600ms (WATCHDOG).
 
 ## PID Tuning
 STEP 1 — Without propellers, check the Serial Monitor:
-     - Tilt the drone -> do P/R/Y values change logically?
-     - Arm + low throttle -> do the motors spin up smoothly?
+- Tilt the drone -> do P/R/Y values change logically?
+- Arm + low throttle -> do the motors spin up smoothly?
 STEP 2 — Tuning Kp (increase until it oscillates, then drop back to 60%):
-    Kp_pitch / Kp_roll: start at 1.0, increase by 0.3
+-Kp_pitch / Kp_roll: start at 1.0, increase by 0.3
 STEP 3 — Tuning Kd (eliminates fast vibrations):
-    Kd_pitch / Kd_roll: start at 0.5, increase by 0.2
+-Kd_pitch / Kd_roll: start at 0.5, increase by 0.2
 STEP 4 — Low Ki (corrects steady-state drift):
-    Ki_*: keep at 0.01-0.05, increase only if it drifts
+-Ki_*: keep at 0.01-0.05, increase only if it drifts
 GOOD STARTING VALUES for 8520 motors:
-    Kp=1.8  Ki=0.05  Kd=0.9
+-Kp=1.8  Ki=0.05  Kd=0.9
 
 > **Note:** Inline comments explaining the PID implementation in the source code are written in Romanian.
