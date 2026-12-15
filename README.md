@@ -2,6 +2,8 @@
 
 Firmware for a 4-motor DIY quadcopter controlled by an ESP32, powered by a 3.7V LiPo battery with a voltage boost converter and MOSFET + flyback diode motor drivers.
 
+![ESP32 Quadcopter](drona.jpeg)
+
 ## Overview
 - **Microcontroller:** ESP32
 - **Power Stage:** 3.7V LiPo battery with DC-DC voltage booster
